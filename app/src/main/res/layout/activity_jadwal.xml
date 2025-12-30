@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/bg_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_header"
+        android:layout_width="match_parent"
+        android:layout_height="70dp">
+
+        <TextView
+            android:text="Jadwal Kuliah"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- Pilihan Hari -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnSenin"
+                android:text="Senin"
+                android:background="@drawable/bg_button"
+                android:textColor="@android:color/white"
+                android:layout_marginEnd="8dp"
+                android:layout_width="100dp"
+                android:layout_height="40dp"/>
+
+            <Button
+                android:id="@+id/btnSelasa"
+                android:text="Selasa"
+                android:background="@drawable/bg_button"
+                android:textColor="@android:color/white"
+                android:layout_marginEnd="8dp"
+                android:layout_width="100dp"
+                android:layout_height="40dp"/>
+
+            <Button
+                android:id="@+id/btnRabu"
+                android:text="Rabu"
+                android:background="@drawable/bg_button"
+                android:textColor="@android:color/white"
+                android:layout_marginEnd="8dp"
+                android:layout_width="100dp"
+                android:layout_height="40dp"/>
+
+            <Button
+                android:id="@+id/btnKamis"
+                android:text="Kamis"
+                android:background="@drawable/bg_button"
+                android:textColor="@android:color/white"
+                android:layout_marginEnd="8dp"
+                android:layout_width="100dp"
+                android:layout_height="40dp"/>
+
+            <Button
+                android:id="@+id/btnJumat"
+                android:text="Jumat"
+                android:background="@drawable/bg_button"
+                android:textColor="@android:color/white"
+                android:layout_marginEnd="8dp"
+                android:layout_width="100dp"
+                android:layout_height="40dp"/>
+
+            <Button
+                android:id="@+id/btnSabtu"
+                android:text="Sabtu"
+                android:background="@drawable/bg_button"
+                android:textColor="@android:color/white"
+                android:layout_width="100dp"
+                android:layout_height="40dp"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Hari Terpilih -->
+    <TextView
+        android:id="@+id/tvHariTerpilih"
+        android:text="Senin"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:padding="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:padding="16dp"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Empty State -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:text="Hari ini tidak ada jadwal kuliah"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"/>
+
+</LinearLayout>
